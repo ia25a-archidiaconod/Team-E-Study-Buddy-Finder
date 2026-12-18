@@ -4,10 +4,10 @@ Dieses Repo gehört einem Scrum-Team von Lernenden (Informatiker/in EFZ, 2. Lehr
 
 ## Stack (fix)
 
-- Client: React mit Vite, JavaScript (kein TypeScript), Ordner `client/`
-- Server: Node.js mit Express, ES-Module, Ordner `server/`
+- Client: React mit Vite, JavaScript (kein TypeScript), Ordner `client`
+- Server: Node.js mit Express, ES-Module, Ordner `server`
 - Datenbank: SQLite über das eingebaute Modul `node:sqlite` (`DatabaseSync`), Schema in `server/src/db.js`
-- Tests: eingebauter Test-Runner `node:test` mit `fetch`, Ordner `server/test/`
+- Tests: eingebauter Test-Runner `node:test` mit `fetch`, Ordner `server/test`
 - **Keine neuen Frameworks oder Libraries** (kein Next.js, kein ORM, keine UI-Library, kein TypeScript), ausser das Team hat es entschieden und hier eingetragen.
 
 ## Aufbau einer Änderung
